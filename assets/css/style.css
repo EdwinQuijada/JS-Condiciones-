@@ -1,0 +1,34 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px; 
+  background-color: rgb(247, 235, 220);
+}
+
+img {
+  width: 200px;
+  cursor: pointer;
+}
+
+.borde-rojo {
+  border: 2px solid rgb(0, 0, 0);
+}
+
+.stickers img {
+  width: 100px;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.stickers input {
+  width: 60px;
+  text-align: center;
+}
+
+.seccion {
+  margin-bottom: 40px; 
+}
+
+button{ 
+  background-color: rgb(172, 171, 171);
+  color: rgb(0, 0, 0);
+}
